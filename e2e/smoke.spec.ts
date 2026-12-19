@@ -6,3 +6,4 @@ test('library renders empty state and import button', async ({ page }) => {
   await expect(page.getByText('Your library is empty')).toBeVisible();
   await expect(page.getByRole('button', { name: 'Import EPUB' })).toBeVisible();
 });
+

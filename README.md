@@ -93,3 +93,4 @@ npm run test:e2e
 - Playwright browser binaries and `@playwright/test` are not pre-installed in the repo's `node_modules`.
 - Manual testing against 3 real Project Gutenberg EPUBs is pending an environment with external network access.
 - Nice-to-have items (reading statistics, full zip library backup, keyboard shortcut cheat sheet, tags/collections) are not yet implemented.
+

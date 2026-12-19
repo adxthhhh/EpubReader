@@ -126,3 +126,4 @@ export function slugifyFilename(title: string): string {
       .slice(0, 60) || 'book'
   );
 }
+

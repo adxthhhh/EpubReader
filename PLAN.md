@@ -62,3 +62,4 @@ A polished, offline-capable, privacy-first EPUB 2 & EPUB 3 reader built as a Pro
 - Optional TTS (`src/lib/tts.ts`) using Web Speech API (if clean and fast)
 - Complete `README.md`, update `PROJECT.md` with known limitations and test results
 - Final build, lint, typecheck, test pass, and commit
+

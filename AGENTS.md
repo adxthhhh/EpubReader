@@ -69,3 +69,4 @@ samples/            # Local sample EPUBs for manual/E2E testing (gitignored *.ep
 - Relevant unit tests pass (`npm test`).
 - `npm run build` succeeds for milestone completions.
 - `PROJECT.md` updated and changes committed.
+

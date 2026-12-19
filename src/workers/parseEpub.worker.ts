@@ -303,3 +303,4 @@ if (isWorkerScope || isModuleWorkerScope) {
     }
   };
 }
+

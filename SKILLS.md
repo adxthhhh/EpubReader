@@ -137,3 +137,4 @@ Reusable playbooks for recurring tasks in the **Folio** EPUB Reader repo.
   1. Update `PROJECT.md`: Current status, milestone checkboxes, What works right now, In progress, Next up, Known bugs/limitations, Decisions log, Test EPUB results, Last updated date.
   2. Stage changes and verify `git status` / `git diff --staged`.
   3. Commit with a Conventional Commit message (e.g., `chore: scaffold repo and agent memory files`).
+

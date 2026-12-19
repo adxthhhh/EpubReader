@@ -103,3 +103,4 @@ export function TocDrawer({ open, toc, currentHref, onSelect, onClose }: TocDraw
     </aside>
   );
 }
+

@@ -44,3 +44,4 @@ describe('formatting helpers', () => {
     expect(formatMinutes(120)).toBe('2h left');
   });
 });
+

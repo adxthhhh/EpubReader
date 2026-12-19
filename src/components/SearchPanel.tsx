@@ -133,3 +133,4 @@ export function SearchPanel({ open, onSearch, onSelectResult, onClose }: SearchP
     </aside>
   );
 }
+

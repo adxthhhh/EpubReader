@@ -337,3 +337,4 @@ export function SettingsPanel({ open, onClose }: SettingsPanelProps) {
     </aside>
   );
 }
+

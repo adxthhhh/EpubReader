@@ -252,3 +252,4 @@ export async function deleteBookOverride(bookId: string): Promise<void> {
   const db = await getDb();
   await db.delete('bookOverrides', bookId);
 }
+

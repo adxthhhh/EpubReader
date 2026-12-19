@@ -11,3 +11,4 @@ export async function sha256Hex(buffer: ArrayBuffer): Promise<string> {
   }
   return hex;
 }
+

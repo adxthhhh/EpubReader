@@ -171,3 +171,4 @@ export const DEFAULT_SETTINGS: AppearanceSettings = {
   flowMode: 'paginated',
   brightness: 1,
 };
+

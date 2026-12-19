@@ -1094,3 +1094,4 @@ export function Reader({ book, onBack }: ReaderProps) {
     </div>
   );
 }
+

@@ -98,3 +98,4 @@ export const useSettingsStore = create<SettingsState>((set, get) => ({
     return resolveTheme(get().getEffectiveSettings().theme);
   },
 }));
+

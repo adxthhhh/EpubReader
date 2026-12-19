@@ -354,3 +354,4 @@ export function Library({ onOpenBook }: LibraryProps) {
     </div>
   );
 }
+

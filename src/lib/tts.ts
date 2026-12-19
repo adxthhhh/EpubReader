@@ -33,3 +33,4 @@ export function resumeSpeech(): void {
   if (!isTtsSupported()) return;
   window.speechSynthesis.resume();
 }
+

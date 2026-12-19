@@ -128,3 +128,4 @@ export function formatMinutes(minutes: number): string {
   const m = minutes % 60;
   return m > 0 ? `${h}h ${m}m left` : `${h}h left`;
 }
+

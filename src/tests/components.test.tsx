@@ -69,3 +69,4 @@ describe('TocDrawer', () => {
     expect(active).toHaveAttribute('aria-current', 'page');
   });
 });
+

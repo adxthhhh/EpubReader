@@ -37,3 +37,4 @@ export function sanitizeHtml(dirty: string): string {
 export function stripHtml(dirty: string): string {
   return DOMPurify.sanitize(dirty, { ALLOWED_TAGS: [] }).trim();
 }
+
