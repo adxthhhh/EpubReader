@@ -1,10 +1,31 @@
+import { useEffect, useState } from 'react';
+import { ErrorBoundary } from './components/ErrorBoundary';
+import { Library } from './components/Library';
+import { Reader } from './components/Reader';
+import { useLibraryStore } from './store/useLibraryStore';
+import { useSettingsStore } from './store/useSettingsStore';
+
 export default function App() {
+  const [openBookId, setOpenBookId] = useState<string | null>(null);
+  const hydrateSettings = useSettingsStore((s) => s.hydrate);
+  const books = useLibraryStore((s) => s.books);
+
+  useEffect(() => {
+    void hydrateSettings();
+  }, [hydrateSettings]);
+
+  const activeBook = openBookId ? books.find((b) => b.id === openBookId) ?? null : null;
+
   return (
-    <main className="flex min-h-full items-center justify-center bg-surface text-fg p-6">
-      <div className="text-center">
-        <h1 className="text-2xl font-semibold tracking-tight">Folio</h1>
-        <p className="mt-2 text-sm text-muted">Offline EPUB Reader — initializing…</p>
-      </div>
-    </main>
+    <ErrorBoundary
+      fallbackTitle="Folio encountered an unexpected error"
+      onReset={() => setOpenBookId(null)}
+    >
+      {activeBook ? (
+        <Reader book={activeBook} onBack={() => setOpenBookId(null)} />
+      ) : (
+        <Library onOpenBook={setOpenBookId} />
+      )}
+    </ErrorBoundary>
   );
 }
