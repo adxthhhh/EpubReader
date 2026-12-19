@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+[data-theme='light'] {
+  --bg-surface: #fafaf9;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #f5f5f4;
+  --text-primary: #1c1917;
+  --text-secondary: #57534e;
+  --border-color: #e7e5e4;
+  --accent-color: #b45309;
+  --accent-hover: #92400e;
+  --danger-color: #b91c1c;
+}
+
+[data-theme='sepia'] {
+  --bg-surface: #f4ecd8;
+  --bg-elevated: #fbf6e9;
+  --bg-subtle: #e9dec2;
+  --text-primary: #3b2f23;
+  --text-secondary: #685541;
+  --border-color: #d6c7a9;
+  --accent-color: #9a3412;
+  --accent-hover: #7c2d12;
+  --danger-color: #991b1b;
+}
+
+[data-theme='dark'] {
+  --bg-surface: #18181b;
+  --bg-elevated: #27272a;
+  --bg-subtle: #202024;
+  --text-primary: #f4f4f5;
+  --text-secondary: #a1a1aa;
+  --border-color: #3f3f46;
+  --accent-color: #f59e0b;
+  --accent-hover: #fbbf24;
+  --danger-color: #f87171;
+}
+
+[data-theme='oled'] {
+  --bg-surface: #000000;
+  --bg-elevated: #111113;
+  --bg-subtle: #09090b;
+  --text-primary: #e4e4e7;
+  --text-secondary: #a1a1aa;
+  --border-color: #27272a;
+  --accent-color: #f59e0b;
+  --accent-hover: #fbbf24;
+  --danger-color: #f87171;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-surface);
+    color: var(--text-primary);
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
